@@ -1,5 +1,4 @@
 
-# trpg system 기획서
 
 ## 일상
 
